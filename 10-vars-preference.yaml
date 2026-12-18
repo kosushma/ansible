@@ -1,0 +1,24 @@
+- name: variables to print
+  hosts: web
+  vars_prompt:
+  - name: COURSE
+    prompt: Please enter the course name
+    private: false #not confidential
+  - name: TRAINER
+    prompt: Please enter the traniner name
+    private: false
+  - name: DURATION
+    prompt: Please enter the Duration
+    private: false
+  vars:
+    COURSE: "Devops with AWS from Play Level"
+    DURATION: "120HRS"
+    TRAINER: "Sivakumar Reddy M"
+  tasks:
+  - name: print the course information
+    vars:
+      COURSE: "Devops with AWS from Task level"
+      DURATION: "120HRS"
+      TRAINER: "Sivakumar Reddy M"
+    ansible.builtin.debug:
+      msg: "Hi, I am learning {{COURSE}}, Duration is: {{DURATION}}, Trainer: {{TRAINER}}"
