@@ -19,6 +19,6 @@
     vars:
       COURSE: "Devops with AWS from Task level"
       DURATION: "120HRS"
-      TRAINER: "Sivakumar Reddy M"
+      TRAINER: "kumar Reddy M"
     ansible.builtin.debug:
       msg: "Hi, I am learning {{COURSE}}, Duration is: {{DURATION}}, Trainer: {{TRAINER}}"

@@ -1,6 +1,6 @@
 - name: nginx install and run
   hosts: web
-  become: yes 
+  become: yes #root level
   tasks:
   - name: install nginx
     ansible.builtin.package:
