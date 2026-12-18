@@ -3,8 +3,9 @@
   become: yes 
   tasks:
   - name: install nginx
-    ansible.built.in.package:
-      name: nginxstate: present
+    ansible.builtin.package:
+      name: nginx
+      state: present
 
   - name: run nginx
     ansible.builtin.service:
