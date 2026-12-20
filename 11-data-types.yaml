@@ -2,6 +2,7 @@
 - name: develop course information
   hosts: localhost
   connection: local
+
   vars:
     course: "DevOps with AWS"
     duration: 120
@@ -17,6 +18,7 @@
       ci: jenkins
       cm: ansible
       cloud: aws
+
   tasks:
     - name: print the course information
       ansible.builtin.debug:
