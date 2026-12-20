@@ -5,7 +5,7 @@
   - name: my_number
     prompt: please enter the number
     private: false
-    tasks:
+  tasks:
   - name: print this if less than 10
     ansible.builtin.debug:
       msg: "Given number {{ my_number }} is less 10"
