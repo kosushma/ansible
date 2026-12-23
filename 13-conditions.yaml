@@ -1,0 +1,17 @@
+- name: create user
+  hosts: web
+  become: yes
+  task:
+  - name: check user exit or not
+    ansible.builtin.command: id expense
+    register: user
+  - name: print the user information
+    anisible.builtin.debug:
+     msg: "USER info: {{user}}"
+
+
+
+  - name: create user
+    ansible.builtin.command: useradd expense
+    when: USER.rc !=0
+    
