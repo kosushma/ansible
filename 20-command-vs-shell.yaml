@@ -4,3 +4,6 @@
   tasks:
   - name: execute the command
     ansible.builtin.command: ls -lrt > /tmp/output.txt
+
+  - name: execute the shell
+    ansible.builtin.shell: ls -lrt > /tmp/output.txt
