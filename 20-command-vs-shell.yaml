@@ -2,8 +2,5 @@
   hosts: local
   connection: local
   tasks:
-  - name: execute the command
-    ansible.builtin.command: ls -lrt > /tmp/output.txt
-
   - name: execute 
     ansible.builtin.shell: ls -lrt > /tmp/output.txt
