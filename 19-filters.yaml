@@ -13,7 +13,7 @@
       msg: "{{ greeting | upper }}"
 
   - name: conver to lowercase
-    vars: vars:
+    vars: 
       greeting: "Hello Ramesh"
     ansible.builtin.debug:
       msg: "{{ greeting | lower }}"
