@@ -8,6 +8,6 @@
      state: present
     loop:
     - mysql
-    - nginix
+    - nginx
     - postfix
     - httpd
