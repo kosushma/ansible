@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-    subnet_id: subnet-
-    sg_id:
-    ami_id:
+    subnet_id: subnet-03c2e45c1016b59d3
+    sg_id: sg-0db6a2d65d63d951c
+    ami_id: ami-0055977a6e828a4f4
     instances:
     - mysql
     - backend
@@ -18,3 +18,4 @@
       security_group: "{{ sg_id }}"
       image_id: "{{ ami_id }}"
     loop: "{{ instance }}"
+    register: output
