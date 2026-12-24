@@ -1,6 +1,5 @@
 - name: create ec2 and r53 records
-  hosts: local
-  connection: local
+  hosts: all
   vars:
     subnet_id: subnet-03c2e45c1016b59d3
     sg_id: sg-0db6a2d65d63d951c
