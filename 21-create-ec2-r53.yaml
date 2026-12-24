@@ -5,6 +5,7 @@
     subnet_id: subnet-03c2e45c1016b59d3
     sg_id: sg-0db6a2d65d63d951c
     ami_id: ami-0055977a6e828a4f4
+    zone: kosushma.online
     instances:
     - mysql
     - backend
@@ -23,3 +24,15 @@
   - name: print the output
     ansible.builtin.debug:
       msg: "{{ output }}"
+
+  - name: create route53 records
+    amazon.aws.route53:
+      state: present
+      zone: "{{ zone }}"
+      record: "{{ item.item }}.{{ zone }}"
+      type: A
+      ttl: 1
+      value: "{{ item.instances[0].private_ip_address }}"
+      wait: true
+      overwrite: true
+    loop: "{{ output.results }}"
