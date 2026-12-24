@@ -46,7 +46,7 @@
       ttl: 1
       value: "{{ item.instances[0].public_ip_address }}"
       wait: true
-      overwrite:true
+      overwrite: true
     loop: "{{ output.results }}"
     when: item.item == "frontend"
 
