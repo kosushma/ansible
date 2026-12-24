@@ -1,5 +1,5 @@
 - name: nginx install and run
-  hosts: web
+  hosts: local
   become: yes #root level
   tasks:
   - name: install nginx
